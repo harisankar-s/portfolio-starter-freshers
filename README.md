@@ -142,7 +142,7 @@ git remote add origin https://github.com/<your-username>/portfolio.git
 git push -u origin main
 ```
 
-> When `git push` asks for a password, paste a **personal access token**, not your GitHub password. Create one at GitHub → Settings → Developer settings → Personal access tokens → *Tokens (classic)* → Generate, and tick the `repo` scope.
+> When `git push` asks for a password, paste a **personal access token**, not your GitHub password. Create a **fine-grained** token at GitHub → Settings → Developer settings → Personal access tokens → *Fine-grained tokens* → Generate new token. Under *Repository access* choose **Only select repositories** and pick your portfolio repo, set *Repository permissions → Contents* to **Read and write**, and give it an expiry date (90 days is fine). Never paste the token into your code or commit it.
 
 ### 3b. Connect the repository to Netlify
 
